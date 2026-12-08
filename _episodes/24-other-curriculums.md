@@ -43,4 +43,19 @@ OTN has hosted other workshops in the past which contain different code sets tha
 
 - [Dalhousie Biologging Course 2024](https://ocean-tracking-network.github.io/2024-biologging-class/index.html)
 
+- OTN Symposium Early Career Researcher Workshop 2024 - [Detection Efficiency, GAMs, Machine Learning code here](https://ocean-tracking-network.github.io/2024-symp-ecr-setup/) and the [Actel Lesson code is here](https://github.com/ocean-tracking-network/2024-ecrworkshop-actel)
+
+- [GLATOS Workshop 2025](https://ocean-tracking-network.github.io/2025-glatos-workshop/)
+
+- [Dalhousie Biologging Course 2025](https://ocean-tracking-network.github.io/2025-biologging-class/)
+
+- [OTN's Early Career Researcher Workshop 2025](https://ocean-tracking-network.github.io/2025-mrf-ecr-workshop/)
+
+- [GLATOS workshop 2026](https://ocean-tracking-network.github.io/glatos-workshop-2026/)
+
+- [SCAS Workshop 2026](https://github.com/ocean-tracking-network/SCAS-workshop-2026)
+
+- OTN Symposium Early Career Researcher Workshop 2026 - [Public Data, Animations, Patter, GAMs, and YAPs + iSSF code here](https://ocean-tracking-network.github.io/2026-OTN-symposium-ecr-workshop/)
+
 Many of our Intro to R workshops are based upon this curriculum from [The Carpentries](https://datacarpentry.org/R-ecology-lesson/index.html).
+

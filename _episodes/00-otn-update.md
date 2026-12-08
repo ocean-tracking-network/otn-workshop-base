@@ -18,7 +18,7 @@ Please contact **OTNDC@DAL.CA** if you are interested in connecting with your re
 
 ##  Intended Audience
 
-This set of workshop material is directed at researchers who are ready to begin the work of acoustic telemetry data analysis. The first few lessons will begin with introductory R - no previous coding experince required. The workshop material progresses into more advanced techniques as we move along, beginning around lesson 8 "Introduction to Glatos". 
+This set of workshop material is directed at researchers who are ready to begin the work of acoustic telemetry data analysis. The first few lessons will begin with introductory R - no previous coding experince required. The workshop material progresses into more advanced techniques as we move along, beginning around lesson 8 "Introduction to Glatos". Then, the workshop progresses to learn about geospatial data, public data sources, and other tools like Git.
 
 If you'd like to refresh your R coding skills outside of this workshop curriculum, we recommend [Data Analysis and Visualization in R for Ecologists](https://datacarpentry.org/R-ecology-lesson/ "Website for R ecology lesson") as a good starting point. Much of this content is included in the first two lessons of this workshop.
 
@@ -53,6 +53,13 @@ This package is designed for studies where animals tagged with acoustic tags are
 Author: Dr. Hugo Flavio, ( hflavio@wlu.ca )
 
 
+#### Intro to the `pathroutr` Package
+
+The goal of `pathroutr` is to provide functions for re-routing paths that cross land around barrier polygons. The use-case in mind is movement paths derived from location estimates of marine animals. Due to error associated with these locations it is not uncommon for these tracks to cross land. The `pathroutr` package aims to provide a pragmatic and fast solution for re-routing these paths around land and along an efficient path. You can learn more [here](https://github.com/jmlondon/pathroutr)
+
+Author: Dr. Josh M London ( josh.london@noaa.gov )
+
+
 ####  Intro to the `remora` Package
 
 This package is designed for the Rapid Extraction of Marine Observations for Roving Animals (`remora`). This is [an R package](https://github.com/IMOS-AnimalTracking/remora) that enables the integration of animal acoustic telemetry data with oceanographic observations collected by ocean observing programs. It includes functions for:
@@ -65,10 +72,3 @@ This package is designed for the Rapid Extraction of Marine Observations for Rov
 Whilst the functions in `remora` were primarily developed to work with acoustic telemetry data, the environmental data extraction and integration functionalities will work with other spatio-temporal ecological datasets (eg. satellite telemetry, species sightings records, fisheries catch records).
 
 Maintainer: Created by a team from [IMOS Animal Tracking Facility](https://imos.org.au/facilities/animaltracking), adapted to work on OTN-formatted data by Bruce Delo ( bruce.delo@dal.ca )
-
-
-#### Intro to the `pathroutr` Package
-
-The goal of `pathroutr` is to provide functions for re-routing paths that cross land around barrier polygons. The use-case in mind is movement paths derived from location estimates of marine animals. Due to error associated with these locations it is not uncommon for these tracks to cross land. The `pathroutr` package aims to provide a pragmatic and fast solution for re-routing these paths around land and along an efficient path. You can learn more [here](https://github.com/jmlondon/pathroutr)
-
-Author: Dr. Josh M London ( josh.london@noaa.gov )
