@@ -49,6 +49,9 @@ install.packages('nanoparquet')
 # Lubridate - part of Tidyverse, improves the process of creating date objects
 install.packages('lubridate')
 
+# Nanoparquet (reading parquet files into dataframes)
+install.packages('nanoparquet')
+
 # GGmap - complimentary to ggplot2, which is in the Tidyverse
 install.packages('ggmap')
 #This is a temporarily available API key you can use for plotting StadiaMaps in ggmap this workshop. You SHOULD NOT rely on this key being available after the workshop.
@@ -86,6 +89,7 @@ remotes::install_github('ocean-tracking-network/glatos')
 install.packages('stringr')
 install.packages('mapview')
 install.packages('spdplyr')
+install.packages('geodata')
 
 # Lubridate - part of Tidyverse, improves the process of creating date objects
 install.packages('lubridate')
@@ -137,7 +141,7 @@ install.packages("robis")   #OBIS package
 
 # Dataset and Code
 
-<b>Once the above packages are installed</b>, you can download the datasets and code for this workshop from <b>[this link](https://github.com/ocean-tracking-network/glatos-workshop-2026/tree/master)</b>
+<b>Once the above packages are installed</b>, you can download the datasets and code for this workshop from <b>[this link](https://github.com/ocean-tracking-network/otn-workshop-base/tree/masterr)</b>
 
 1. Select the GREEN "Code" button at the top and choose "Download ZIP"
 2. Unzip the folder and move to secure location on your computer (Documents, Desktop etc.)
