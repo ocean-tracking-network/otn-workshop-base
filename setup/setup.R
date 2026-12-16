@@ -3,8 +3,6 @@
 ### R version: 3.6.x or newer (recommend 4.0.x) and RStudio.
 ### Windows users: Please also download the Rtools version compatible with your R version https://cran.r-project.org/bin/windows/Rtools/history.html (not for MacOS)
 
-# Advanced Telemetry Workshop ONLY: You must install also GDAL software, which can take a long time. See the extra setup document provided.
-
 # Once R/RStudio is installed: open RStudio and run this install script. Please run it line-by-line instead of all at once in case there are errors.
 
 #Note: When running through the installs, you may encounter a prompt asking you to upgrade dependent packages.
@@ -40,7 +38,7 @@ install.packages("viridis")
 
 
 ## Advanced Telemetry Workshop Requirements ----
-# rgdal
+# rgdal - NOTE: This is likely deprecated
 install.packages('rgdal')
 library(rgdal)
 rgdal::getGDALVersionInfo()
@@ -65,9 +63,11 @@ install.packages('lubridate')
 # GGmap - complimentary to ggplot2, which is in the Tidyverse
 install.packages('ggmap')
 
-#SP and Raster packages for mapping.
+# More packages for mapping.
 install.packages('sp')
 install.packages('raster')
+install.packages('sf')
+install.packages('terra')
 
 # Install actel
 library(remotes)
@@ -80,10 +80,8 @@ install.packages('knitr', dependencies = TRUE)
 
 # Install additonal packages for `remora` lesson
 install.packages('readr')
-install.packages('sf')
 install.packages('stars')
 
-# Install remora
 install.packages('devtools')
 library(devtools)
 devtools::install_github('ocean-tracking-network/remora@workshop_ready', force=TRUE)
@@ -97,7 +95,14 @@ install.packages('plotly')
 install.packages('gganimate')
 install.packages('ggspatial')
                                                             
-                                                            
+# GAMs lesson - install packages for modelling and plotting.
+install.packages("mgcv")
+install.packages("gratia")
+
+# Public data lesson(s) - additional packages
+install.packages("maps") #world basemap for drawing maps with ggplot
+install.packages("robis")   #OBIS package  
+
 
 ### Dataset and Code -----
 # Once the packages are installed, you can download the datasets and code for this workshop from https://github.com/ocean-tracking-network/otn-workshop-base/tree/master.
