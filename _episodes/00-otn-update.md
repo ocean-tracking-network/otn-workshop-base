@@ -18,7 +18,7 @@ Please contact **OTNDC@DAL.CA** if you are interested in connecting with your re
 
 ##  Intended Audience
 
-This set of workshop material is directed at researchers who are ready to begin the work of acoustic telemetry data analysis. The first few lessons will begin with introductory R - no previous coding experince required. The workshop material progresses into more advanced techniques as we move along, beginning around lesson 8 "Introduction to Glatos". Then, the workshop progresses to learn about geospatial data, public data sources, and other tools like Git.
+This set of workshop material is directed at researchers who are ready to begin the work of acoustic telemetry data analysis. The first few lessons will begin with introductory R - no previous coding experince required. The workshop material progresses into more advanced techniques as we move along, beginning around lesson 8 "Introduction to Glatos". Then, the workshop progresses to geospatial data, public data sources, and other tools like Git.
 
 If you'd like to refresh your R coding skills outside of this workshop curriculum, we recommend [Data Analysis and Visualization in R for Ecologists](https://datacarpentry.org/R-ecology-lesson/ "Website for R ecology lesson") as a good starting point. Much of this content is included in the first two lessons of this workshop.
 

@@ -111,7 +111,7 @@ Now we can begin to make a model. In the next several sections we will make mult
 
 ### Comparing Smoothers
 
-A smooth is what makes predictions between points make sense, but there are multiple types.
+A smoother is what makes predictions between points make sense, but there are multiple types.
 ~~~
 ### Comparing different smoothers ----
 
@@ -154,7 +154,7 @@ tibble(h=c(0:23)) %>%
   geom_hline(yintercept=0)+
   coord_polar()
 
-# here you can see that the circular smooth was able to predict time more accurately,
+# here you can see that the resulting circular smooth was able to predict time more accurately,
 # where hour 23 and hour 0 needed to have similar values
 ~~~
 {: .language-r}
@@ -164,7 +164,9 @@ tibble(h=c(0:23)) %>%
 
 Next we can add a random effect of individual to account for individual variation. This is only possible if individual ID is a FACTOR. We did this already in the data prep step so we are ready!
 
-We're also going to test two different functions to make a GAM --> `mgcv::gam` and `mgcv::bam`
+We're also going to test two different functions to make a GAM: `mgcv::gam` and `mgcv::bam`
+
+Colloquially, you can think of "`bam`" as a "big GAM", since this function performs better on larger datasets.  You can reduce runtimes from hours to seconds on large data with negligible differences in the resulting smooths using `bam`. This can be important in acoustic telemetry!
 
 ~~~
 ### Adding random effects ----
@@ -177,7 +179,7 @@ m1 <-model_data %>%
         s(h, bs = "cc", k=5)+ 
         s(fcatnum, bs="re"), #random effect of individual!
       data=., 
-      method="REML")
+      method="REML") #widely reccomended estimation method
 
 #use BAM next to compare
 
@@ -187,8 +189,8 @@ m2 <-model_data %>%
         s(h, bs = "cc", k=5)+ 
         s(fcatnum, bs="re"), #random effect of individual!
       data=., 
-      method="fREML", 
-      discrete=T)
+      method="fREML", #this means "fast REML", available in BAM 
+      discrete=T) #bins covariates for speed increase, available in BAM
 
 # predict depth use for one individual to compare GAM and BAM
 
@@ -211,7 +213,11 @@ tibble(h=c(0:23)) %>%
 
 
 ### Learning about Knots
-How "wiggly" should our data be? How many inflection points do we expect? How do we keep the predictive power without overfitting? Arguably the most important part of formulating your GAM will be setting the knots in the function.
+How "wiggly" should our data be? How many inflection points do we expect? How do we keep the predictive power without overfitting? Arguably the most important part of formulating your GAM will be setting the knots in the function. 
+
+A "k-value" in your GAM function will prescribe the number of "wiggles" or bends in your predicted relationship and can be used to test hypotheses. For example, if you are looking to test seasonal variation in your response variable (and you live in the northern hemisphere) you can expect there to be four different relationships across the four different seasons. For this reason, you could set your "k-value" to 5 (aka: 5 knots/inflection points) to allow for the different seasonal segments.
+
+Note: More knots allow a more flexible curve, though overfitting risk rises.
 
 ~~~
 ### Playing with different knots ----
@@ -357,7 +363,7 @@ s1 <- model_data3 %>%
 
 What if you want to know how the hourly depth-use changes through the year? An interaction between hour-of-day and day-of-year can do this! Many animals change their diel patterns across the year.
 
-Adding in regression family is also important so impossible values aren't predicted. For example: pressure should never be negative, therefore predictions shouldn't be "normal/Gaussian".
+Adding in a regression family is also important so impossible values aren't predicted. For example: pressure should never be negative, therefore predictions shouldn't be "normal/Gaussian".
 
 ~~~
 ### Adding in interactions and family ----
