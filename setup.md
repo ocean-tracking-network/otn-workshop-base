@@ -49,6 +49,9 @@ install.packages('nanoparquet')
 # Lubridate - part of Tidyverse, improves the process of creating date objects
 install.packages('lubridate')
 
+# Nanoparquet (reading parquet files into dataframes)
+install.packages('nanoparquet')
+
 # GGmap - complimentary to ggplot2, which is in the Tidyverse
 install.packages('ggmap')
 #This is a temporarily available API key you can use for plotting StadiaMaps in ggmap this workshop. You SHOULD NOT rely on this key being available after the workshop.
@@ -69,7 +72,7 @@ install.packages("viridis")
 
 ```r
 
-# rgdal
+# rgdal - NOTE: THIS IS LIKELY DEPRECIATED
 install.packages('rgdal')
 library(rgdal)
 rgdal::getGDALVersionInfo()
@@ -86,6 +89,7 @@ remotes::install_github('ocean-tracking-network/glatos')
 install.packages('stringr')
 install.packages('mapview')
 install.packages('spdplyr')
+install.packages('geodata')
 
 # Lubridate - part of Tidyverse, improves the process of creating date objects
 install.packages('lubridate')
@@ -93,9 +97,11 @@ install.packages('lubridate')
 # GGmap - complimentary to ggplot2, which is in the Tidyverse
 install.packages('ggmap')
 
-#SP and Raster packages for mapping.
+#Packages for mapping.
 install.packages('sp')
 install.packages('raster')
+install.packages('sf')
+install.packages('terra')
 
 # Install actel
 library(remotes)
@@ -107,10 +113,9 @@ install.packages('knitr', dependencies = TRUE)
 
 # Install additonal packages for `remora` lesson
 install.packages('readr')
-install.packages('sf')
 install.packages('stars')
 
-# Install remora
+
 install.packages('devtools')
 library(devtools)
 devtools::install_github('ocean-tracking-network/remora@workshop_ready', force=TRUE)
@@ -124,12 +129,19 @@ install.packages('plotly')
 install.packages('gganimate')
 install.packages('ggspatial')
 
+# GAMs lesson - install packages for modelling and plotting.
+install.packages("mgcv")
+install.packages("gratia")
+
+# Public data lesson(s) - additional packages
+install.packages("maps") #world basemap for drawing maps with ggplot
+install.packages("robis")   #OBIS package
 
 ```
 
 # Dataset and Code
 
-<b>Once the above packages are installed</b>, you can download the datasets and code for this workshop from <b>[this link](https://github.com/ocean-tracking-network/glatos-workshop-2026/tree/master)</b>
+<b>Once the above packages are installed</b>, you can download the datasets and code for this workshop from <b>[this link](https://github.com/ocean-tracking-network/otn-workshop-base/tree/masterr)</b>
 
 1. Select the GREEN "Code" button at the top and choose "Download ZIP"
 2. Unzip the folder and move to secure location on your computer (Documents, Desktop etc.)
